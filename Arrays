@@ -1,0 +1,63 @@
+Unit3) arrays one dimensional two dimensional and multidimensional
+1)
+#include <stdio.h>
+int main()
+{
+// array declaration and initialization
+int arr[5] = {2, 4, 8, 12, 16};
+// accessing element at index 2 i.e 3rd element
+printf("%d ", arr[2]);
+// accessing element at index 4 i.e last element
+printf("%d ", arr[4]);
+// accessing element at index 0 i.e first element
+printf("%d ", arr[0]);
+return 0;
+}
+Output - 8 16 2
+
+
+Unit3)
+2)
+#include <stdio.h>
+int main()
+{
+int arr[5] = {2, 4, 8, 12, 16};
+// Print each element of
+// array using loop
+printf("Printing Array Elements\n");
+for(int i = 0; i < 5; i++){
+printf("%d ", arr[i]);
+}
+printf("\n");
+// Printing array element in reverse
+printf("Printing Array Elements in Reverse\n");
+for(int i = 4; i>=0; i--)
+{
+printf("%d ", arr[i]);
+}
+return 0;
+}
+Output –
+Printing Array Elements
+2 4 8 12 16
+Printing Array Elements in Reverse
+16 12 8 4 2
+
+Unit3
+3)
+#include <stdio.h>
+int main()
+{
+int numbers[5] = {10, 20, 30, 40, 50};
+for (int i = 0; i < 5; i++)
+{
+printf("Element %d: %d\n", i, numbers[i]);
+}
+return 0;
+}
+Output –
+Element 0: 10
+Element 1: 20
+Element 2: 30
+Element 3: 40
+Element 4: 50
